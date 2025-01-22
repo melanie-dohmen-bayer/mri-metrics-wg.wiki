@@ -20,6 +20,7 @@
 | Downstream Dosimetry Task       | - | task specific for MRI to CT translation | - |
 | CW-SSIM      | Complex Wavelet SSIM | - | - |
 | AHIQ | Attention-based Hybrid Image Quality  | - | https://github.com/IIGROUP/AHIQ |
+| HaarPSI | Haar Wavelet based  | - | - |
 
 
 
