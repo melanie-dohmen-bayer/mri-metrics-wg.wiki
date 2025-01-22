@@ -7,4 +7,8 @@
 | mridata.org | k-space data available  | approx. 256 datasets | - | - | | can be created from k-space data |  | http://www.mridata.org/|             |
 
 
+## Acquisition of new images
+Info from Maurico: possibility to accquire T3/T7 scans at at U-Bern (details to follow) 
+
+
 
