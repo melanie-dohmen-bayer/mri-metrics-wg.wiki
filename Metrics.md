@@ -3,7 +3,7 @@
 |  Abbrevation | Full Name | Description | Publication Link|
 |--------------|-----------|-------------|-----------|
 | SSIM       | Structural Similarity Index Measure | kernel-wise comparison of lumination, structure and contrast | [From Error Visibility to Structural Similarity](https://ieeexplore.ieee.org/document/1284395)|
-| MS-SSIM      |Multi-Scale SSIM | SSIM on multiple scales | [Multiscale structural similarity for image quality assessment]https://ieeexplore.ieee.org/document/1292216) |
+| MS-SSIM      |Multi-Scale SSIM | SSIM on multiple scales | [Multiscale structural similarity for image quality assessment](https://ieeexplore.ieee.org/document/1292216) |
 | LPIPS   | Learned Perceptual Image Patch Similarity | learned metric based on patches | - |
 | DISTS   | Deep Image Structure and Texture Similarity | learned, similar to LPIPS adding texture features | - |
 | PSNR       | Peak Signal-to-Noise Ration | - | - |
