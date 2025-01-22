@@ -19,6 +19,10 @@
 |  Abbrevation | Full Name | Description | Publication Link|
 |--------------|-----------|-------------|-----------|
 | Downstream Dosimetry Task       | - | task specific for MRI to CT translation | - |
+| AHIQ | Attention-based Hybrid Image Quality  | - | https://github.com/IIGROUP/AHIQ |
+
+
+
 
 ## Non-Reference Metrics
 |  Abbrevation | Full Name | Description | Publication Link|
