@@ -23,4 +23,8 @@
 ## Non-Reference Metrics
 |  Abbrevation | Full Name | Description | Publication Link|
 |--------------|-----------|-------------|-----------|
-| BLUR   | - | - | - |
+| BLUR   | - | from skimage package | - |
+| blurred edge width  | - | - | - |
+| NIQE  | - | - | - |
+| BRISQUE  | - | - | - |
+
