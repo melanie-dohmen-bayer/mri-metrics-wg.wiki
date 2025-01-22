@@ -16,11 +16,12 @@
 
 |  Abbrevation | Full Name | Description | Publication Link|
 |--------------|-----------|-------------|-----------|
-| Downstream Dosimetry Task       | - | task specific for MRI to CT translation | - |
-| CW-SSIM      | Complex Wavelet SSIM | - | - |
+| Dosimetric       | - | task specific for MRI-only radiation therapy: compares the radiation dosage plan based off the synthetic
+CT to that which the patient received based on the true CT | [Machine Learning for Medical Image Translation: A Systematic Review](https://www.mdpi.com/2306-5354/10/9/1078) |
+| CW-SSIM      | Complex Wavelet SSIM | more robust to small translations + rotations | [Complex Wavelet Structural Similarity: A New Image Similarity Index](https://ieeexplore.ieee.org/document/5109651) |
 | DISTS   | Deep Image Structure and Texture Similarity | learned, similar to LPIPS adding texture features | [Image Quality Assessment: Unifying Structure and Texture Similarity](https://arxiv.org/abs/2004.07728) |
-| AHIQ | Attention-based Hybrid Image Quality  | - | [Attentions Help CNNs See Better: Attention-based Hybrid Image Quality Assessment Network](https://ieeexplore.ieee.org/document/9857006) |
-| HaarPSI | Haar wavelet-based perceptual similarity index  | - | [A Haar wavelet-based perceptual similarity index for image quality assessment](https://www.math.uni-bremen.de/cda/HaarPSI/publications/[HaarPSI_preprint_v4.pdf](https://www.math.uni-bremen.de/cda/HaarPSI/publications/HaarPSI_preprint_v4.pdf)) |
+| AHIQ | Attention-based Hybrid Image Quality  | Learned metric, won the [NTIRE Challange 2022](https://openaccess.thecvf.com/content/CVPR2022W/NTIRE/papers/Gu_NTIRE_2022_Challenge_on_Perceptual_Image_Quality_Assessment_CVPRW_2022_paper.pdf) | [Attentions Help CNNs See Better: Attention-based Hybrid Image Quality Assessment Network](https://ieeexplore.ieee.org/document/9857006) |
+| HaarPSI | Haar wavelet-based perceptual similarity index  | Best performing on medical images in this [paper](https://arxiv.org/abs/2203.07809) | [A Haar wavelet-based perceptual similarity index for image quality assessment](https://www.math.uni-bremen.de/cda/HaarPSI/publications/[HaarPSI_preprint_v4.pdf](https://www.math.uni-bremen.de/cda/HaarPSI/publications/HaarPSI_preprint_v4.pdf)) |
 
 
 
