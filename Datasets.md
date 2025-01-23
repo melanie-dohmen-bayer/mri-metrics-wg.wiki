@@ -9,6 +9,6 @@
 
 ## Acquisition of new images
 * Info from Maurico: possibility to acquire 3T/7T scans at University of Bern. Details to follow
-* Info from Matthias: possibility to acquire pre-clinical scans at Bayer CMR lab (Dr. F. Kreis). Details to follow
+* Info from Matthias: possibility to obtain pre-clinical scans or phantom images at Bayer CMR lab (Dr. F. Kreis). Details to follow
 
 
