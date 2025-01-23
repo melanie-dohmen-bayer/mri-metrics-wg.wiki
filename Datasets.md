@@ -8,7 +8,7 @@
 | K2S Challenge | undersampled k-space/ ref. reconstruction | ? | knee | tissue segmentation | ? | provided | https://k2s.grand-challenge.org/Data/ |
 
 ## Acquisition of new images
-Info from Maurico: possibility to acquire 3T/7T scans at University of Bern (details to follow) 
-
+* Info from Maurico: possibility to acquire 3T/7T scans at University of Bern. Details to follow
+* Info from Matthias: possibility to acquire pre-clinical scans at Bayer CMR lab (Dr. F. Kreis). Details to follow
 
 
