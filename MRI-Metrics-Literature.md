@@ -3,3 +3,11 @@
 [2] Dohmen, M., Truong, T., Baltruschat, I., Lenga, M. **Five Pitfalls When Assessing Synthetic Medical Images with Reference Metrics** In: Mukhopadhyay, A., Oksuz, I., Engelhardt, S., Mehrof, D., Yuan, Y. (eds) Deep Generative Models. DGM4MICCAI 2024. Lecture Notes in Computer Science, vol 15224. Springer, Cham.[ [Link] ](https://arxiv.org/abs/2408.06075)
 
 [3] S. Kastryulin, J. Zakirov, N. Pezzotti and D. V. Dylov, **Image Quality Assessment for Magnetic Resonance Imaging** in IEEE Access, vol. 11, pp. 14154-14168, 2023 [ [Link] ](https://arxiv.org/abs/2203.07809)
+
+[4] Mason, A., Rioux, J., Clarke, S. E., Costa, A., Schmidt, M., Keough, V., Huynh, T., Beyea, S. **Comparison of Objective Image Quality Metrics to Expert Radiologists' Scoring of Diagnostic Quality of MR Images** IEEE Transactions on Medical Imaging, 39(4), 1064–1072, 2020[ [Link] ](https://doi.org/10.1109/TMI.2019.2930338)
+
+[5] Chow, L. S., Rajagopal, H., Paramesran, R., and Alzheimer's Disease Neuroimaging Initiative. **Correlation between subjective and objective assessment of magnetic resonance (MR) images.** Magnetic Resonance Imaging, 34(6), 820–831, 2016[ [Link] ](https://doi.org/10.1016/j.mri.2016.03.006)
+
+[6] M. J. Muckley et al., **Results of the 2020 fastMRI Challenge for Machine Learning MR Image Reconstruction.** IEEE Transactions on Medical Imaging, 40(9), 2306-2317, 2021[ [Link] ](https://doi.org/10.1109/TMI.2021.3075856)
+
+[7] IEEE Standards Association. **P3382 Performance Metrics for MRI Image Reconstruction Working Group.**[ [Link] ]https://sagroups.ieee.org/sasc-medimage-sg/
