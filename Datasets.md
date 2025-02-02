@@ -9,6 +9,7 @@
 | Calgary-Campinas | k-space / ref. reconstruction / additional DICOM (without k-space) | 167 subjects | brain | no labels | T1 | can be created from k-space data | provided | https://sites.google.com/view/calgary-campinas-dataset/ |   |
 | OCMR | k-space / ref. reconstruction / additional DICOM (without k-space) | 53 subjects | heart | no labels | Cardiac CINE | can be created from k-space data | provided |  https://github.com/MRIOSU/OCMR/ |   |
 | M4Raw | k-space / ref. reconstruction / additional DICOM (without k-space) | 183 subjects | brain | no labels | T1, T2, FLAIR | can be created from k-space data | provided |  https://github.com/mylyu/M4Raw |   | 
+| HCP S1200 | DICOM (without k-space) | 35 subjects | brain | no labels | T1, T2, DWI | ? | provided |  http://humanconnectome.org/data/  |   | 
 | K2S Challenge | undersampled k-space/ ref. reconstruction | ? | knee | tissue segmentation | ? | provided | https://k2s.grand-challenge.org/Data/ | | |
 |OASIS | reference reconstructions | ? | brain | ? | ? | ? | https://sites.wustl.edu/oasisbrains/| | |
 ## Acquisition of new images
