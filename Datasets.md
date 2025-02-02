@@ -10,8 +10,8 @@
 | OCMR | k-space / ref. reconstruction / additional DICOM (without k-space) | 53 subjects | heart | no labels | Cardiac CINE | can be created from k-space data | provided |  https://github.com/MRIOSU/OCMR/ |   |
 | M4Raw | k-space / ref. reconstruction / additional DICOM (without k-space) | 183 subjects | brain | no labels | T1, T2, FLAIR | can be created from k-space data | provided |  https://github.com/mylyu/M4Raw |   |
     
-| K2S Challenge | undersampled k-space/ ref. reconstruction | ? | knee | tissue segmentation | ? | provided | https://k2s.grand-challenge.org/Data/ |
-|OASIS | reference reconstructions | ? | brain | ? | ? | ? | https://sites.wustl.edu/oasisbrains/|
+| K2S Challenge | undersampled k-space/ ref. reconstruction | ? | knee | tissue segmentation | ? | provided | https://k2s.grand-challenge.org/Data/ | |
+|OASIS | reference reconstructions | ? | brain | ? | ? | ? | https://sites.wustl.edu/oasisbrains/| |
 ## Acquisition of new images
 * Info from Maurico: possibility to acquire 3T/7T scans at University of Bern. Details to follow
 * Info from Matthias: possibility to obtain pre-clinical scans or phantom images at Bayer CMR lab (Dr. F. Kreis). Details to follow
