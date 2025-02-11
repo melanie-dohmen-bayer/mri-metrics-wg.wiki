@@ -10,4 +10,6 @@
 
 [6] M. J. Muckley et al., **Results of the 2020 fastMRI Challenge for Machine Learning MR Image Reconstruction.** IEEE Transactions on Medical Imaging, 40(9), 2306-2317, 2021[ [Link] ](https://doi.org/10.1109/TMI.2021.3075856)
 
-[7] IEEE Standards Association. **P3382 Performance Metrics for MRI Image Reconstruction Working Group.**[ [Link] ](https://sagroups.ieee.org/sasc-medimage-sg/)
+[7] Adamson PM, Desai AD, Dominic J et al., **Using deep feature distances for evaluating the perceptual quality of MR image reconstructions.** Magn Reson Med. 2025; 1-14. [ [Link] ](https://doi.org/10.1002/mrm.30437)
+
+[8] IEEE Standards Association. **P3382 Performance Metrics for MRI Image Reconstruction Working Group.**[ [Link] ](https://sagroups.ieee.org/sasc-medimage-sg/)
