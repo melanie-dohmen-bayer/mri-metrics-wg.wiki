@@ -13,3 +13,7 @@
 [7] Adamson PM, Desai AD, Dominic J et al., **Using deep feature distances for evaluating the perceptual quality of MR image reconstructions.** Magn Reson Med. 2025; 1-14. [ [Link] ](https://doi.org/10.1002/mrm.30437)
 
 [8] IEEE Standards Association. **P3382 Performance Metrics for MRI Image Reconstruction Working Group.**[ [Link] ](https://sagroups.ieee.org/sasc-medimage-sg/)
+
+[9] Tan . **Evaluating Machine Learning-Based MRI Reconstruction Using Digital Image Quality Phantoms** 2024 [ [Link] ](https://pmc.ncbi.nlm.nih.gov/articles/PMC11200466/)
+
+[10] Wang **Magnetic Resonance Fingerprinting with compressed sensing and distance metric learning** 2016 [ [Link] ](https://www.sciencedirect.com/science/article/abs/pii/S0925231215014101)
