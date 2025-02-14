@@ -1,6 +1,4 @@
-## Distortions
-
-Please add any kind of distortions / quality deficiencies / artifacts, that typically appear during MR reconstruction
+Please add any kind of distortions / quality deficiencies / artifacts, that typically appear during MR reconstruction.
 
 | short name | Where and why it appears |
 |------------|-------------------------|
