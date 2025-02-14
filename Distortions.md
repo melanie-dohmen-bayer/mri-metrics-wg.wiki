@@ -2,4 +2,4 @@ Please add any kind of distortions / quality deficiencies / artifacts, that typi
 
 | short name | where and why it appears | possible simulation/ implementation; parameters |
 |------------|------------------------- |--------------------------------------|
-| Blur       | when reconstructed images are optimized with error metrics, such as MAE or MSE | convolution with Gaussian Filter; \sigma  |
+| Blur       | when reconstructed images are optimized with error metrics, such as MAE or MSE | convolution with Gaussian Filter; $\sigma$  |
