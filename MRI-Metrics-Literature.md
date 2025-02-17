@@ -19,3 +19,5 @@
 [10] Wang **Magnetic Resonance Fingerprinting with compressed sensing and distance metric learning** 2016 [ [Link] ](https://www.sciencedirect.com/science/article/abs/pii/S0925231215014101)
 
 [11] Yazdani **Reconstruction of Simulated Magnetic Resonance Fingerprinting Using Accelerated Distance Metric Learning** 2023 [ [Link] ](https://fbt.tums.ac.ir/index.php/fbt/article/view/234)
+
+[12] Robson, P.M., Grant, A.K., Madhuranthakam, A.J., Lattanzi, R., Sodickson, D.K. and McKenzie, C.A. **Comprehensive quantification of signal-to-noise ratio and g-factor for image-based and k-space-based parallel imaging reconstructions** Magn. Reson. Med., 60: 895-907. (2008)[ [Link] ](https://onlinelibrary.wiley.com/doi/10.1002/mrm.21728)
