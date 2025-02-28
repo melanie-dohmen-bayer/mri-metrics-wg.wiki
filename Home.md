@@ -1,4 +1,4 @@
-Welcome to the mri-metrics-wg wiki!
+Welcome to the MRI Metrics Workgroup Wiki.
 
 **General objectives of the project:**
 
