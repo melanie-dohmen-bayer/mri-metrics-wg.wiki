@@ -1,4 +1,4 @@
-[1] Dohmen, M., Klemens, M., Truong, T., Baltruschat, I., Lenga, M. **Similarity and Quality Metrics for MRI Image-to-Image Translation** accepted for  *Nature Scientific Reports*, Jan 2025 [ [Link] ](https://arxiv.org/abs/2405.08431)
+[1] Dohmen, M., Klemens, M., Truong, T., Baltruschat, I., Lenga, M. **Similarity and Quality Metrics for MRI Image-to-Image Translation** accepted for  *Nature Scientific Reports*, Jan 2025 [ [Link] ](https://www.nature.com/articles/s41598-025-87358-0)
 
 [2] Dohmen, M., Truong, T., Baltruschat, I., Lenga, M. **Five Pitfalls When Assessing Synthetic Medical Images with Reference Metrics** In: Mukhopadhyay, A., Oksuz, I., Engelhardt, S., Mehrof, D., Yuan, Y. (eds) Deep Generative Models. DGM4MICCAI 2024. Lecture Notes in Computer Science, vol 15224. Springer, Cham.[ [Link] ](https://arxiv.org/abs/2408.06075)
 
