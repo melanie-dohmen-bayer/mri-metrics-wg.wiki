@@ -36,9 +36,10 @@
 | QEMDIM | No Reference IQA | uses multi-directional filters to extract quality-aware features | [Quality evaluation of no-reference MR images using multidirectional filters and image statistics](https://doi.org/10.1002/mrm.27084) |
 | NOMRIQA | No Reference IQA | uses high-boost filtering of binary coefficients | [No-reference image quality assessment of magnetic resonance images with high-boost filtering and local features](https://doi.org/10.1002/mrm.28201) |
 
-## Priorities
+## Which metrics are used most frequently?
 
 ![image](https://github.com/user-attachments/assets/aa2fa950-e0da-4231-a600-51856393919d)
 Fig.4b from Y. Chen et al., "AI-Based Reconstruction for Fast MRI—A Systematic Review and Meta-Analysis," in Proceedings of the IEEE, vol. 110, no. 2, pp. 224-245, Feb. 2022, doi: 10.1109/JPROC.2022.3141367. 
 
-
+![image](https://github.com/user-attachments/assets/eb3b46ce-66f2-4ed9-a0dd-f3eb2312f1fd)
+Fig.9a from Safari M, Eidex Z, Chang CW, Qiu RLJ, Yang X. Advancing MRI Reconstruction: A Systematic Review of Deep Learning and Compressed Sensing Integration. ArXiv [Preprint]. 2025 Feb 1:arXiv:2501.14158v2. PMID: 39975448; PMCID: PMC11838702.
